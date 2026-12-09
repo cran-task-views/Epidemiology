@@ -213,6 +213,13 @@ task view, which has a dedicated section on
 - `r pkg("aedseo")`: Automated and Early Detection of Seasonal Epidemic Onset
   through estimation of the exponential growth rate and computation of the sum
   of cases exceeding a certain threshold over the past k units of time.
+- `r pkg("swash")`: Provides tools for the analysis of infectious disease
+  dynamics using panel data (region × time). It includes methods for
+  studying the spatial spread of epidemics, such as the Swash-Backwash
+  Model of the Single Epidemic Wave developed by
+  [Cliff and Haggett (2006)](https://doi.org/10.1007/s10109-006-0027-8),
+  phenomenological growth models, and spatial statistics for identifying
+  clusters and hotspots.
 
 #### Individual-level data
 
