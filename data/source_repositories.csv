@@ -76,7 +76,6 @@
 "epiphy","chgigot/epiphy"
 "episensr","dhaine/episensr"
 "epitab","stulacy/epitab"
-"epitools",NA
 "epitrix","reconhub/epitrix"
 "epiworldR","UofUEpiBio/epiworldR"
 "epiworldRShiny","UofUEpiBio/epiworldRShiny"
@@ -117,6 +116,7 @@
 "socialmixr","epiforecasts/socialmixr"
 "superspreading","epiverse-trace/superspreading"
 "surveillance",NA
+"swash",NA
 "tidyrates","rfsaldanha/tidyrates"
 "trendeval","reconverse/trendeval"
 "trending","reconverse/trending"
